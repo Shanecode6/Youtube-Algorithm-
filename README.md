@@ -38,6 +38,14 @@ a controlled simulation?
 7. Implement hybrid recommendation scoring.
 8. Compare recommendation strategies.
 
+## Research Notebooks
+
+[Original Parent Paper Implementation](./parent_code/rq2-trends.ipynb)
+
+[Modified Novel Implementation](./parent_code/rq2_trends_modified.ipynb)
+
+[Experimental Results](./results/overall_results.csv)
+
 ## Novel Contribution
 
 The proposed hybrid recommendation model combines
