@@ -67,7 +67,19 @@ and controlled simulations.
 
 [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/Shanecode6/Youtube-Algorithm-/blob/main/notebooks/YouTube_Shorts_XGBoost_Recommendation.ipynb)
 
+## Run the Modified Implementation
 
+
+parent-paper implementation in Google Colab.
+
+[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/Shanecode6/Youtube-Algorithm-/blob/main/parent_code/rq2_trends_modified.ipynb)
+
+### Execution Instructions
+
+1. Open the notebook in Google Colab.
+2. Connect to a Python runtime.
+3. Select Runtime > Run all.
+4. Review the recommendation comparison results.
 
 ## Author
 
