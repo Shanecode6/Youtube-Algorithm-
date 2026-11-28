@@ -63,6 +63,11 @@ recommendation algorithm or individual viewer records.
 Results are based on historical aggregate analytics
 and controlled simulations.
 
+## Run This Project in Google Colab
+
+[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/Shanecode6/Youtube-Algorithm-/blob/main/notebooks/YouTube_Shorts_XGBoost_Recommendation.ipynb)
+
+
 ## Author
 
 Shane Cumberbatch
@@ -70,3 +75,4 @@ The Pennsylvania State University
 
 Independent Research Project
 Fall 2026
+
