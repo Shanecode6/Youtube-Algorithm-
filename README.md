@@ -1,2 +1,72 @@
-# Original implementation
-The hybrid scoring module is a starter implementation, not a copy of your existing notebook.
+# YouTube Recommendation Simulation
+
+## Project Overview
+
+This research project investigates YouTube recommendation
+strategies using machine learning, YouTube Studio analytics,
+and simulated AI viewer agents.
+
+The project builds upon existing research examining
+YouTube's recommendation system and filter bubbles.
+
+## Research Question
+
+Can a hybrid recommendation strategy combining XGBoost
+video performance predictions and simulated viewer
+preferences improve recommendation outcomes within
+a controlled simulation?
+
+## Technologies Used
+
+- Python
+- Google Colab
+- XGBoost
+- Pandas
+- NumPy
+- Scikit-learn
+- Matplotlib
+- Seaborn
+
+## Methodology
+
+1. Review foundational research papers.
+2. Reproduce original research visualizations.
+3. Collect YouTube Studio analytics.
+4. Clean and preprocess datasets.
+5. Train and evaluate XGBoost models.
+6. Develop simulated AI viewer agents.
+7. Implement hybrid recommendation scoring.
+8. Compare recommendation strategies.
+
+## Novel Contribution
+
+The proposed hybrid recommendation model combines
+predicted video performance with viewer preferences
+to investigate personalized recommendation strategies.
+
+## Repository Structure
+
+| Directory | Description |
+|---|---|
+| parent_papers | Foundational research papers |
+| parent_code | Original research implementations |
+| notebooks | Google Colab implementations |
+| data | Dataset documentation |
+| results | Experimental results and visualizations |
+| report | Research paper and presentation |
+
+## Limitations
+
+The project does not have access to YouTube's internal
+recommendation algorithm or individual viewer records.
+
+Results are based on historical aggregate analytics
+and controlled simulations.
+
+## Author
+
+Shane Cumberbatch
+The Pennsylvania State University
+
+Independent Research Project
+Fall 2026
