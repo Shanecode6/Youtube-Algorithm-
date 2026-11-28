@@ -25,3 +25,5 @@ These results establish a reproduced analytical baseline
 for the proposed recommendation simulation.
 
 All original code belongs to its respective authors.
+
+[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/Shanecode6/Youtube-Algorithm-/blob/main/parent_code/rq2_trends_modified.ipynb)
