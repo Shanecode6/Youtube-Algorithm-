@@ -1,0 +1,26 @@
+{
+    "Gaming Fan": {
+        "Gaming": 1.0,
+        "Comedy": 0.2,
+        "Reaction": 0.3,
+        "Other": 0.1
+    },
+    "Comedy Fan": {
+        "Gaming": 0.2,
+        "Comedy": 1.0,
+        "Reaction": 0.5,
+        "Other": 0.1
+    },
+    "Reaction Fan": {
+        "Gaming": 0.3,
+        "Comedy": 0.5,
+        "Reaction": 1.0,
+        "Other": 0.1
+    },
+    "Mixed Viewer": {
+        "Gaming": 0.7,
+        "Comedy": 0.7,
+        "Reaction": 0.7,
+        "Other": 0.7
+    }
+}
