@@ -73,7 +73,7 @@ and controlled simulations.
 
 ## Run This Project in Google Colab
 
-[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/Shanecode6/Youtube-Algorithm-/blob/main/notebooks/YouTube_Shorts_XGBoost_Recommendation.ipynb)
+[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/Shanecode6/Youtube-Algorithm-/blob/main/notebooks/YouTube_Shorts_XGBoost_Recommendation-2.ipynb)
 
 ## Run the Modified Implementation
 
@@ -87,7 +87,8 @@ parent-paper implementation in Google Colab.
 1. Download Data
 2. Open the notebook in Google Colab.
 3. Connect to a Python runtime.
-4. Select Runtime > Run all.
+4. place the files where it ask for files
+5. Select Runtime > Run all.
 
 ## Author
 
