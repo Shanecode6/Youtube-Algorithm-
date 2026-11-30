@@ -82,13 +82,12 @@ parent-paper implementation in Google Colab.
 
 [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/Shanecode6/Youtube-Algorithm-/blob/main/parent_code/rq2_trends_modified.ipynb)
 
-### Execution Instructions
+### Execution Instructions for both codes
 
 1. Download Data
 2. Open the notebook in Google Colab.
 3. Connect to a Python runtime.
 4. Select Runtime > Run all.
-5. Review the recommendation comparison results.
 
 ## Author
 
