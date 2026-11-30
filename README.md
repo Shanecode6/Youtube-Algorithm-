@@ -84,10 +84,11 @@ parent-paper implementation in Google Colab.
 
 ### Execution Instructions
 
-1. Open the notebook in Google Colab.
-2. Connect to a Python runtime.
-3. Select Runtime > Run all.
-4. Review the recommendation comparison results.
+1. Download Data
+2. Open the notebook in Google Colab.
+3. Connect to a Python runtime.
+4. Select Runtime > Run all.
+5. Review the recommendation comparison results.
 
 ## Author
 
